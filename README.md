@@ -4,7 +4,11 @@ Single-file browser game built with HTML, CSS, and Canvas.
 
 ## Play
 
-Open `index.html` in a browser.
+**[Play in your browser · 在线游玩](https://loaff123.github.io/starforge-defender/)**
+
+For offline play, open `index.html` in a browser.
+
+桌面端用 WASD 或方向键移动，鼠标瞄准，按住空格射击。手机上用左侧摇杆移动，在战场上拖动另一根手指瞄准和射击。
 
 ## Desktop controls
 
